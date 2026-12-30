@@ -1,0 +1,45 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# CrewAI local storage and memory
+.crewai/
+crewai_storage/
+*.db
+*.sqlite3
+
+# Log files
+*.log
+logs/
+
+# Build and distribution files
+build/
+dist/
+*.egg-info/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
